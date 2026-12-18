@@ -1,0 +1,10 @@
+{
+  "$schema": "https://developers.cloudflare.com/workers/wrangler/config-schema.json",
+  "name": "asws",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-18",
+  "ai": { "binding": "AI" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "asws-db", "database_id": "81a1c4a4-fd35-4224-9492-e8a28587d4f2" }
+  ]
+}
